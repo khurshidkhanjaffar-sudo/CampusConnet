@@ -17,10 +17,10 @@
 | S.No | Student Name | Roll Number | 
 
 
-**|------|--------------|-------------|
+|------|--------------|-------------|
 | 1 | Khursheed Mehmood Khan | S26BARIN1M01208 | 
 | 2 | Muhammad Irfan | S26BARIN1M01200 | 
-| 3 | Muhammad Suleman | S26BARIN1M010183 |**
+| 3 | Muhammad Suleman | S26BARIN1M010183 |
 
 ---
 
