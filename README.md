@@ -11,7 +11,7 @@
 
 **Projct Name:** **CampusConnect** 
  
-   **Group Members:** 2 
+   **Group Members:** **3**
 
 | S.No | Student Name | Roll Number |
 |------|--------------|-------------|
