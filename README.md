@@ -10,9 +10,10 @@
 ## Group Details
 
 **Projct Name:** **CampusConnect**
-**Group Size:** 2
+      **Group Size:** 2
 
 | S.No | Student Name | Roll Number | 
+
 |------|--------------|-------------|-------|
 | 1 | Khursheed Mehmood Khan | S26BARIN1M01208 | 
 | 2 | Muhammad Irfan | S26BARIN1M01200 | 
