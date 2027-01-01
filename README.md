@@ -14,8 +14,8 @@
 
 | S.No | Student Name | Roll Number | Email |
 |------|--------------|-------------|-------|
-| 1 | Khursheed Mehmood Khan | S26BARIN1M01208 | khurshidkhanjaffar@gmail.com |
-| 2 | Muhammad Irfan | S26BARIN1M01200 | irfankhankhetran1122@gmail.com |
+| 1 | Khursheed Mehmood Khan | S26BARIN1M01208 | 
+| 2 | Muhammad Irfan | S26BARIN1M01200 | 
 
 ---
 
