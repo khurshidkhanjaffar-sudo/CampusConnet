@@ -4,14 +4,14 @@ Fall 2026 Semester Project
 
 ## Group Details
 
-**Group Name:** CampusConnect
+**Project Name:** CampusConnect
 
 **Group Size:** 2
 
-| S.No | Student Name | Roll Number | Email |
-|------|--------------|-------------|-------|
-| 1 | Khursheed Mehmood Khan | S26BARIN1M01208 | khurshidkhanjaffar@gmail.com |
-| 2 | Muhammad Irfan | S26BARIN1M01200 | irfankhankhetran1122@gmail.com |
+| S.No | Student Name | Roll Number | 
+|------|--------------|-------------|
+| 1 | Khursheed Mehmood Khan | S26BARIN1M01208 |
+| 2 | Muhammad Irfan | S26BARIN1M01200 |
 
 ## 1. Introduction
 
